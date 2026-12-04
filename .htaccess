@@ -1,0 +1,3 @@
+# Custom 404 handler for Apache / XAMPP when accessed at /recipe-share/
+ErrorDocument 404 /recipe-share/404.php
+
